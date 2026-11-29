@@ -59,9 +59,9 @@ export function versionsForFamily(family) {
   return VERSIONS.filter((v) => v.devices.some((d) => DEVICE_FAMILY[d] === family))
 }
 
-/** Dropdown text, e.g. "AGNOS 19.9 (recommended)" */
+/** Dropdown text, e.g. "AGNOS 19.9" (no "recommended" tag: people leave the default selected) */
 export function versionLabel(version) {
-  return `AGNOS ${version.agnos}${version.default ? ' (recommended)' : ''}`
+  return `AGNOS ${version.agnos}`
 }
 
 /** Subtitle shown next to the dropdown entry, e.g. "BluePilot 7.1" */

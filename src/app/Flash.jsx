@@ -631,7 +631,7 @@ function VersionPicker({ deviceType, initialId, onSelect }) {
       <div className="text-center">
         <h2 className="text-3xl font-bold mb-2">Which AGNOS version?</h2>
         <p className="text-xl text-gray-600 max-w-xl">
-          Pick the version that matches the BluePilot release you plan to install. If you are not sure, use the recommended one.
+          Pick the AGNOS version that matches the BluePilot release you plan to install. The release is shown after each version, and the list starts on the newest one, so check it before you continue.
         </p>
       </div>
 

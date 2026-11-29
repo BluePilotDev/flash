@@ -17,7 +17,7 @@ test('AGNOS picker lists BluePilot versions for the chosen device', () => {
 
   const options = [...screen.getByTestId('version-select').querySelectorAll('option')].map((o) => o.textContent)
   expect(options).toEqual([
-    'AGNOS 19.9 (recommended) — BluePilot 7.1',
+    'AGNOS 19.9 — BluePilot 7.1',
     'AGNOS 18.5 — BluePilot 7.0',
     'AGNOS 16 — BluePilot 6.0',
     'AGNOS 18.3 — openpilot 0.11.1',
